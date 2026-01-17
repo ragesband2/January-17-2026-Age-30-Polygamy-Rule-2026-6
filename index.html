@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age 30 Polygamy Rule 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #f5f5f5;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #d1d1d1;
+            margin-bottom: 20px;
+        }
+        
+        .voice-controls {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .voice-btn {
+            padding: 10px 20px;
+            background: linear-gradient(45deg, #4e54c8, #8f94fb);
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(142, 148, 251, 0.4);
+        }
+        
+        .voice-btn.active {
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        th {
+            background: rgba(255, 255, 255, 0.1);
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+        
+        tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .clickable {
+            color: #4e54c8;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .clickable:hover {
+            color: #8f94fb;
+            text-decoration: underline;
+        }
+        
+        .clickable::after {
+            content: '🔊';
+            font-size: 0.8em;
+            margin-left: 5px;
+            opacity: 0.7;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .image-card {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 200px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+        
+        .image-card:hover img {
+            filter: hue-rotate(30deg) saturate(150%);
+            transform: scale(1.05);
+        }
+        
+        .image-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transform: translateX(-100%);
+            transition: all 0.6s;
+        }
+        
+        .image-card:hover::before {
+            transform: translateX(100%);
+        }
+        
+        .glow {
+            box-shadow: 0 0 15px #ff6b6b;
+            animation: glowChange 4s infinite alternate;
+        }
+        
+        @keyframes glowChange {
+            0% {
+                box-shadow: 0 0 15px #ff6b6b;
+            }
+            50% {
+                box-shadow: 0 0 25px #feca57;
+            }
+            100% {
+                box-shadow: 0 0 15px #4e54c8;
+            }
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .info-box {
+            background: rgba(78, 84, 200, 0.2);
+            border-left: 4px solid #4e54c8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .voice-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .image-gallery {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Age 30 Polygamy Rule 2026</h1>
+        <p class="subtitle">Isang pananaw tungkol sa polygamy para sa taong 30 taong gulang pataas</p>
+        
+        <div class="voice-controls">
+            <button id="maleVoice" class="voice-btn">Lalaking Boses</button>
+            <button id="femaleVoice" class="voice-btn">Babae Boses</button>
+        </div>
+    </header>
+    
+    <main>
+        <div class="info-box">
+            <p><span class="clickable" data-text="Ang polygamy ay isang uri ng kasal na kung saan ang isang tao ay maaaring magkaroon ng maraming asawa nang sabay.">Ang polygamy ay isang uri ng kasal na kung saan ang isang tao ay maaaring magkaroon ng maraming asawa nang sabay.</span> Sa ibang kultura, ito ay isang normal na praktika, ngunit sa karamihan ng mga bansa, ito ay hindi legal.</p>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspekto</th>
+                        <th>Paliwanag</th>
+                        <th>Mga Kondisyon</th>
+                        <th>Mga Benepisyo</th>
+                        <th>Mga Hamon</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="clickable" data-text="Legalidad">Legalidad</span></td>
+                        <td><span class="clickable" data-text="Sa Pilipinas, ang polygamy ay ilegal para sa mga Kristiyano ngunit legal para sa mga Muslim sa ilalim ng Code of Muslim Personal Laws.">Sa Pilipinas, ang polygamy ay ilegal para sa mga Kristiyano ngunit legal para sa mga Muslim sa ilalim ng Code of Muslim Personal Laws.</span></td>
+                        <td><span class="clickable" data-text="Kailangang sundin ang mga batas ng relihiyon at estado.">Kailangang sundin ang mga batas ng relihiyon at estado.</span></td>
+                        <td><span class="clickable" data-text="Legal na proteksyon para sa lahat ng asawa at anak.">Legal na proteksyon para sa lahat ng asawa at anak.</span></td>
+                        <td><span class="clickable" data-text="Mga limitasyon ng batas sa ibang lugar.">Mga limitasyon ng batas sa ibang lugar.</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Pinansyal">Pinansyal</span></td>
+                        <td><span class="clickable" data-text="Pagbabahagi ng yaman at responsibilidad sa lahat ng pamilya.">Pagbabahagi ng yaman at responsibilidad sa lahat ng pamilya.</span></td>
+                        <td><span class="clickable" data-text="Kailangang may sapat na kita para suportahan ang lahat ng asawa at anak.">Kailangang may sapat na kita para suportahan ang lahat ng asawa at anak.</span></td>
+                        <td><span class="clickable" data-text="Mas malaking pamilya na maaaring tumulong sa negosyo o hanapbuhay.">Mas malaking pamilya na maaaring tumulong sa negosyo o hanapbuhay.</span></td>
+                        <td><span class="clickable" data-text="Mas mataas na gastusin at kumplikadong pagpaplano ng budget.">Mas mataas na gastusin at kumplikadong pagpaplano ng budget.</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Emosyonal">Emosyonal</span></td>
+                        <td><span class="clickable" data-text="Pagharap sa selos, katiyakan, at pagmamahalan sa maraming relasyon.">Pagharap sa selos, katiyakan, at pagmamahalan sa maraming relasyon.</span></td>
+                        <td><span class="clickable" data-text="Kailangan ng matatag na komunikasyon at pag-unawa sa lahat ng kasangkapan.">Kailangan ng matatag na komunikasyon at pag-unawa sa lahat ng kasangkapan.</span></td>
+                        <td><span class="clickable" data-text="Mas malawak na sistema ng suporta at pagmamahalan.">Mas malawak na sistema ng suporta at pagmamahalan.</span></td>
+                        <td><span class="clickable" data-text="Posibleng hindi pantay na pagkakaloob ng atensyon at pagmamahal.">Posibleng hindi pantay na pagkakaloob ng atensyon at pagmamahal.</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Sosyal">Sosyal</span></td>
+                        <td><span class="clickable" data-text="Pagtanggap ng lipunan sa hindi konbensyonal na pamilyang set-up.">Pagtanggap ng lipunan sa hindi konbensyonal na pamilyang set-up.</span></td>
+                        <td><span class="clickable" data-text="Kailangang handa sa mga paghatol at pananaw ng ibang tao.">Kailangang handa sa mga paghatol at pananaw ng ibang tao.</span></td>
+                        <td><span class="clickable" data-text="Mas malaking network ng pamilya at kaibigan.">Mas malaking network ng pamilya at kaibigan.</span></td>
+                        <td><span class="clickable" data-text="Posibleng diskriminasyon o hindi pagkakaunawaan mula sa iba.">Posibleng diskriminasyon o hindi pagkakaunawaan mula sa iba.</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="clickable" data-text="Pangangalaga">Pangangalaga</span></td>
+                        <td><span class="clickable" data-text="Pag-aalaga sa bawat asawa at anak nang pantay-pantay.">Pag-aalaga sa bawat asawa at anak nang pantay-pantay.</span></td>
+                        <td><span class="clickable" data-text="Kailangan ng sapat na oras para sa bawat pamilya.">Kailangan ng sapat na oras para sa bawat pamilya.</span></td>
+                        <td><span class="clickable" data-text="Mas maraming kamay na tumutulong sa pag-aalaga ng mga anak.">Mas maraming kamay na tumutulong sa pag-aalaga ng mga anak.</span></td>
+                        <td><span class="clickable" data-text="Mahirap hatiin ang oras at atensyon sa lahat.">Mahirap hatiin ang oras at atensyon sa lahat.</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <div class="image-gallery">
+            <div class="image-card glow">
+                <img src="https://picsum.photos/seed/polygamy1/400/300.jpg" alt="Polygamy Image 1">
+            </div>
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/polygamy2/400/300.jpg" alt="Polygamy Image 2">
+            </div>
+            <div class="image-card glow">
+                <img src="https://picsum.photos/seed/polygamy3/400/300.jpg" alt="Polygamy Image 3">
+            </div>
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/polygamy4/400/300.jpg" alt="Polygamy Image 4">
+            </div>
+            <div class="image-card glow">
+                <img src="https://picsum.photos/seed/polygamy5/400/300.jpg" alt="Polygamy Image 5">
+            </div>
+            <div class="image-card">
+                <img src="https://picsum.photos/seed/polygamy6/400/300.jpg" alt="Polygamy Image 6">
+            </div>
+        </div>
+        
+        <div class="info-box">
+            <p><span class="clickable" data-text="Ang pagpili ng polygamy ay isang malaking desisyon na kailangang pag-isipang mabuti.">Ang pagpili ng polygamy ay isang malaking desisyon na kailangang pag-isipang mabuti.</span> <span class="clickable" data-text="Hindi ito para sa lahat, ngunit para sa ilan, ito ay ang tamang daan.">Hindi ito para sa lahat, ngunit para sa ilan, ito ay ang tamang daan.</span> <span class="clickable" data-text="Ang pinakamahalaga ay ang paggalang, pagmamahal, at komunikasyon sa lahat ng kasangkapan.">Ang pinakamahalaga ay ang paggalang, pagmamahal, at komunikasyon sa lahat ng kasangkapan.</span></p>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <p><span class="clickable" data-text="© 2026 Age 30 Polygamy Rule. Lahat ng karapatan ay nakalaan.">© 2026 Age 30 Polygamy Rule. Lahat ng karapatan ay nakalaan.</span></p>
+        <p><span class="clickable" data-text="Para sa marami pang impormasyon, makipag-ugnayan sa amin.">Para sa marami pang impormasyon, makipag-ugnayan sa amin.</span></p>
+    </footer>
+    
+    <script>
+        // Voice synthesis setup
+        let currentVoice = null;
+        let maleVoiceIndex = -1;
+        let femaleVoiceIndex = -1;
+        let voices = [];
+        
+        // Get available voices
+        function updateVoices() {
+            voices = window.speechSynthesis.getVoices();
+            
+            // Find male and female voices
+            for (let i = 0; i < voices.length; i++) {
+                if (voices[i].name.includes('Male') || voices[i].name.includes('male')) {
+                    maleVoiceIndex = i;
+                }
+                if (voices[i].name.includes('Female') || voices[i].name.includes('female')) {
+                    femaleVoiceIndex = i;
+                }
+            }
+            
+            // If no specific male/female voices found, use defaults
+            if (maleVoiceIndex === -1 && voices.length > 0) {
+                maleVoiceIndex = 0;
+            }
+            if (femaleVoiceIndex === -1 && voices.length > 1) {
+                femaleVoiceIndex = 1;
+            } else if (femaleVoiceIndex === -1 && voices.length > 0) {
+                femaleVoiceIndex = 0;
+            }
+        }
+        
+        // Initialize voices
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = updateVoices;
+        }
+        updateVoices();
+        
+        // Voice button event listeners
+        document.getElementById('maleVoice').addEventListener('click', function() {
+            currentVoice = maleVoiceIndex;
+            document.getElementById('maleVoice').classList.add('active');
+            document.getElementById('femaleVoice').classList.remove('active');
+            speak('Lalaking boses ang napili.');
+        });
+        
+        document.getElementById('femaleVoice').addEventListener('click', function() {
+            currentVoice = femaleVoiceIndex;
+            document.getElementById('femaleVoice').classList.add('active');
+            document.getElementById('maleVoice').classList.remove('active');
+            speak('Babaeng boses ang napili.');
+        });
+        
+        // Function to speak text
+        function speak(text) {
+            if ('speechSynthesis' in window) {
+                // Cancel any ongoing speech
+                window.speechSynthesis.cancel();
+                
+                // Create new utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set voice
+                if (currentVoice !== null && voices[currentVoice]) {
+                    utterance.voice = voices[currentVoice];
+                }
+                
+                // Set language to Filipino
+                utterance.lang = 'fil-PH';
+                
+                // Set speech parameters
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                utterance.volume = 1;
+                
+                // Speak
+                window.speechSynthesis.speak(utterance);
+            } else {
+                console.log('Speech synthesis not supported');
+            }
+        }
+        
+        // Add click event to all clickable elements
+        document.querySelectorAll('.clickable').forEach(element => {
+            element.addEventListener('click', function() {
+                const text = this.getAttribute('data-text');
+                speak(text);
+            });
+        });
+        
+        // Add glow effect to images on hover
+        document.querySelectorAll('.image-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                if (!this.classList.contains('glow')) {
+                    this.classList.add('glow');
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                // Only remove glow if it wasn't originally there
+                if (!this.hasAttribute('data-original-glow')) {
+                    this.classList.remove('glow');
+                }
+            });
+        });
+        
+        // Mark original glow cards
+        document.querySelectorAll('.image-card.glow').forEach(card => {
+            card.setAttribute('data-original-glow', 'true');
+        });
+    </script>
+</body>
+</html>
